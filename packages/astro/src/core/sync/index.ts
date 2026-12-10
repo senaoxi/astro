@@ -210,6 +210,13 @@ function getTsReference(type: 'path' | 'types', value: string) {
 
 const CLIENT_TYPES_REFERENCE = getTsReference('types', 'astro/client');
 
+function writeFileIfChangedSync(fs: typeof fsMod, filepath: string, content: string) {
+	try {
+		if (fs.readFileSync(filepath, 'utf-8') === content) return;
+	} catch {}
+	fs.writeFileSync(filepath, content, 'utf-8');
+}
+
 function writeInjectedTypes(settings: AstroSettings, fs: typeof fsMod) {
 	const references: Array<string> = [];
 
@@ -217,7 +224,7 @@ function writeInjectedTypes(settings: AstroSettings, fs: typeof fsMod) {
 		const filepath = fileURLToPath(new URL(filename, settings.dotAstroDir));
 		fs.mkdirSync(dirname(filepath), { recursive: true });
 		if (content) {
-			fs.writeFileSync(filepath, content, 'utf-8');
+			writeFileIfChangedSync(fs, filepath, content);
 		}
 		references.push(normalizePath(relative(fileURLToPath(settings.dotAstroDir), filepath)));
 	}
@@ -226,10 +233,10 @@ function writeInjectedTypes(settings: AstroSettings, fs: typeof fsMod) {
 	if (references.length === 0) {
 		fs.mkdirSync(settings.dotAstroDir, { recursive: true });
 	}
-	fs.writeFileSync(
+	writeFileIfChangedSync(
+		fs,
 		fileURLToPath(new URL('./types.d.ts', settings.dotAstroDir)),
 		astroDtsContent,
-		'utf-8',
 	);
 }
 

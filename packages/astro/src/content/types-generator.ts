@@ -511,7 +511,7 @@ async function writeContentFiles({
 				// If it's the first time, we inject types the usual way. sync() will handle creating files and references. If it's not the first time, we just override the dts content
 				const url = new URL(injectedType.filename, settings.dotAstroDir);
 				await fs.promises.mkdir(path.dirname(fileURLToPath(url)), { recursive: true });
-				await fs.promises.writeFile(url, injectedType.content, 'utf-8');
+				await writeFileIfChanged(fs, url, injectedType.content);
 			} else {
 				settings.injectedTypes.push(injectedType);
 			}
@@ -566,7 +566,8 @@ async function writeContentFiles({
 			});
 		});
 
-		await fs.promises.writeFile(
+		await writeFileIfChanged(
+			fs,
 			new URL('./collections.json', collectionSchemasDir),
 			JSON.stringify(contentCollectionManifest, null, 2),
 		);
@@ -601,10 +602,10 @@ async function writeContentFiles({
 
 	// If it's the first time, we inject types the usual way. sync() will handle creating files and references. If it's not the first time, we just override the dts content
 	if (settings.injectedTypes.some((t) => t.filename === CONTENT_TYPES_FILE)) {
-		await fs.promises.writeFile(
+		await writeFileIfChanged(
+			fs,
 			new URL(CONTENT_TYPES_FILE, settings.dotAstroDir),
 			typeTemplateContent,
-			'utf-8',
 		);
 	} else {
 		settings.injectedTypes.push({
@@ -612,6 +613,17 @@ async function writeContentFiles({
 			content: typeTemplateContent,
 		});
 	}
+}
+
+async function writeFileIfChanged(
+	fsMod: typeof import('node:fs'),
+	filepath: URL | string,
+	content: string,
+): Promise<void> {
+	try {
+		if ((await fsMod.promises.readFile(filepath, 'utf-8')) === content) return;
+	} catch {}
+	await fsMod.promises.writeFile(filepath, content, 'utf-8');
 }
 
 async function generateJSONSchema(
@@ -677,7 +689,7 @@ async function generateJSONSchema(
 			`./${collectionKey.replace(/"/g, '')}.schema.json`,
 			collectionSchemasDir,
 		);
-		await fsMod.promises.writeFile(schemaJsonPath, schemaStr);
+		await writeFileIfChanged(fsMod, schemaJsonPath, schemaStr);
 	} catch (err) {
 		// This should error gracefully and not crash the dev server
 		logger.warn(

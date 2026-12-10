@@ -1,6 +1,9 @@
 import { defineConfig } from 'limina';
 
 export default defineConfig({
+  concurrency: {
+    checkerTypecheck: 6,
+  },
   scope: {
     checkers: {
       auto: {
