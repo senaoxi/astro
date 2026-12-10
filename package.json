@@ -8,7 +8,7 @@
     "url": "git+https://github.com/withastro/astro.git"
   },
   "scripts": {
-    "check": "limina check",
+    "check": "limina check astro-pilot",
     "release": "pnpm run build && changeset publish",
     "build": "turbo run build --filter=astro --filter=create-astro --filter=\"@astrojs/*\" --filter=\"astro-vscode\" --filter=\"@benchmark/*\"",
     "build:ci": "turbo run build:ci --filter=astro --filter=create-astro --filter=\"@astrojs/*\" --filter=\"@benchmark/*\"",
