@@ -193,12 +193,26 @@ importers:
       hono:
         specifier: ^4.13.23
         version: 4.13.23
+    devDependencies:
+      '@astrojs/check':
+        specifier: ^0.9.12
+        version: link:../../packages/language-tools/astro-check
+      typescript:
+        specifier: ^6.0.3
+        version: 6.0.3
 
   examples/basics:
     dependencies:
       astro:
         specifier: ^7.4.14
         version: link:../../packages/astro
+    devDependencies:
+      '@astrojs/check':
+        specifier: ^0.9.12
+        version: link:../../packages/language-tools/astro-check
+      typescript:
+        specifier: ^6.0.3
+        version: 6.0.3
 
   examples/blog:
     dependencies:
@@ -217,12 +231,25 @@ importers:
       sharp:
         specifier: ^0.35.0
         version: 0.35.5(@types/node@22.20.7)
+    devDependencies:
+      '@astrojs/check':
+        specifier: ^0.9.12
+        version: link:../../packages/language-tools/astro-check
+      typescript:
+        specifier: ^6.0.3
+        version: 6.0.3
 
   examples/component:
     devDependencies:
+      '@astrojs/check':
+        specifier: ^0.9.12
+        version: link:../../packages/language-tools/astro-check
       astro:
         specifier: ^7.4.14
         version: link:../../packages/astro
+      typescript:
+        specifier: ^6.0.3
+        version: 6.0.3
 
   examples/container-with-vitest:
     dependencies:
@@ -242,12 +269,18 @@ importers:
         specifier: ^5.1.2
         version: 5.1.2(@opentelemetry/api@1.9.1)(@types/node@22.20.7)(vite@8.4.1)
     devDependencies:
+      '@astrojs/check':
+        specifier: ^0.9.12
+        version: link:../../packages/language-tools/astro-check
       '@types/react':
         specifier: ^19.3.3
         version: 19.3.3
       '@types/react-dom':
         specifier: ^19.3.0
         version: 19.3.0(@types/react@19.3.3)
+      typescript:
+        specifier: ^6.0.3
+        version: 6.0.3
 
   examples/framework-alpine:
     dependencies:
@@ -263,6 +296,13 @@ importers:
       astro:
         specifier: ^7.4.14
         version: link:../../packages/astro
+    devDependencies:
+      '@astrojs/check':
+        specifier: ^0.9.12
+        version: link:../../packages/language-tools/astro-check
+      typescript:
+        specifier: ^6.0.3
+        version: 6.0.3
 
   examples/framework-multiple:
     dependencies:
@@ -311,6 +351,13 @@ importers:
       vue:
         specifier: ^3.5.47
         version: 3.5.47(typescript@6.0.3)
+    devDependencies:
+      '@astrojs/check':
+        specifier: ^0.9.12
+        version: link:../../packages/language-tools/astro-check
+      typescript:
+        specifier: ^6.0.3
+        version: 6.0.3
 
   examples/framework-preact:
     dependencies:
@@ -326,6 +373,13 @@ importers:
       preact:
         specifier: ^11.2.0
         version: 11.2.0(preact-render-to-string@6.8.3)
+    devDependencies:
+      '@astrojs/check':
+        specifier: ^0.9.12
+        version: link:../../packages/language-tools/astro-check
+      typescript:
+        specifier: ^6.0.3
+        version: 6.0.3
 
   examples/framework-react:
     dependencies:
@@ -347,6 +401,13 @@ importers:
       react-dom:
         specifier: ^19.3.1
         version: 19.3.1(react@19.3.1)
+    devDependencies:
+      '@astrojs/check':
+        specifier: ^0.9.12
+        version: link:../../packages/language-tools/astro-check
+      typescript:
+        specifier: ^6.0.3
+        version: 6.0.3
 
   examples/framework-solid:
     dependencies:
@@ -362,6 +423,13 @@ importers:
       solid-js:
         specifier: ^2.0.4
         version: 2.0.4
+    devDependencies:
+      '@astrojs/check':
+        specifier: ^0.9.12
+        version: link:../../packages/language-tools/astro-check
+      typescript:
+        specifier: ^6.0.3
+        version: 6.0.3
 
   examples/framework-svelte:
     dependencies:
@@ -374,6 +442,13 @@ importers:
       svelte:
         specifier: ^5.60.2
         version: 5.60.2(@typescript-eslint/types@8.74.0)
+    devDependencies:
+      '@astrojs/check':
+        specifier: ^0.9.12
+        version: link:../../packages/language-tools/astro-check
+      typescript:
+        specifier: ^6.0.3
+        version: 6.0.3
 
   examples/framework-vue:
     dependencies:
@@ -386,6 +461,13 @@ importers:
       vue:
         specifier: ^3.5.47
         version: 3.5.47(typescript@6.0.3)
+    devDependencies:
+      '@astrojs/check':
+        specifier: ^0.9.12
+        version: link:../../packages/language-tools/astro-check
+      typescript:
+        specifier: ^6.0.3
+        version: 6.0.3
 
   examples/hackernews:
     dependencies:
@@ -395,24 +477,51 @@ importers:
       astro:
         specifier: ^7.4.14
         version: link:../../packages/astro
+    devDependencies:
+      '@astrojs/check':
+        specifier: ^0.9.12
+        version: link:../../packages/language-tools/astro-check
+      typescript:
+        specifier: ^6.0.3
+        version: 6.0.3
 
   examples/integration:
     devDependencies:
+      '@astrojs/check':
+        specifier: ^0.9.12
+        version: link:../../packages/language-tools/astro-check
       astro:
         specifier: ^7.4.14
         version: link:../../packages/astro
+      typescript:
+        specifier: ^6.0.3
+        version: 6.0.3
 
   examples/minimal:
     dependencies:
       astro:
         specifier: ^7.4.14
         version: link:../../packages/astro
+    devDependencies:
+      '@astrojs/check':
+        specifier: ^0.9.12
+        version: link:../../packages/language-tools/astro-check
+      typescript:
+        specifier: ^6.0.3
+        version: 6.0.3
 
   examples/portfolio:
     dependencies:
       astro:
         specifier: ^7.4.14
         version: link:../../packages/astro
+    devDependencies:
+      '@astrojs/check':
+        specifier: ^0.9.12
+        version: link:../../packages/language-tools/astro-check
+      typescript:
+        specifier: ^6.0.3
+        version: 6.0.3
 
   examples/ssr:
     dependencies:
@@ -428,6 +537,13 @@ importers:
       svelte:
         specifier: ^5.60.2
         version: 5.60.2(@typescript-eslint/types@8.74.0)
+    devDependencies:
+      '@astrojs/check':
+        specifier: ^0.9.12
+        version: link:../../packages/language-tools/astro-check
+      typescript:
+        specifier: ^6.0.3
+        version: 6.0.3
 
   examples/starlog:
     dependencies:
@@ -440,15 +556,28 @@ importers:
       sharp:
         specifier: ^0.35.0
         version: 0.35.5(@types/node@22.20.7)
+    devDependencies:
+      '@astrojs/check':
+        specifier: ^0.9.12
+        version: link:../../packages/language-tools/astro-check
+      typescript:
+        specifier: ^6.0.3
+        version: 6.0.3
 
   examples/toolbar-app:
     devDependencies:
+      '@astrojs/check':
+        specifier: ^0.9.12
+        version: link:../../packages/language-tools/astro-check
       '@types/node':
         specifier: ^22.19.0
         version: 22.20.7
       astro:
         specifier: ^7.4.14
         version: link:../../packages/astro
+      typescript:
+        specifier: ^6.0.3
+        version: 6.0.3
 
   examples/vite-plugin-astro-hono:
     dependencies:
@@ -479,6 +608,22 @@ importers:
       vite:
         specifier: ^8.4.1
         version: 8.4.1(@types/node@22.20.7)(esbuild@0.28.2)(jiti@2.7.0)(sass@1.108.2)(tsx@4.23.15)(yaml@2.9.1)
+    devDependencies:
+      '@astrojs/check':
+        specifier: ^0.9.12
+        version: link:../../packages/language-tools/astro-check
+      '@types/react':
+        specifier: ^19.3.3
+        version: 19.3.3
+      '@types/react-dom':
+        specifier: ^19.3.0
+        version: 19.3.0(@types/react@19.3.3)
+      astro:
+        specifier: ^7.4.14
+        version: link:../../packages/astro
+      typescript:
+        specifier: ^6.0.3
+        version: 6.0.3
 
   examples/with-markdoc:
     dependencies:
@@ -488,6 +633,13 @@ importers:
       astro:
         specifier: ^7.4.14
         version: link:../../packages/astro
+    devDependencies:
+      '@astrojs/check':
+        specifier: ^0.9.12
+        version: link:../../packages/language-tools/astro-check
+      typescript:
+        specifier: ^6.0.3
+        version: 6.0.3
 
   examples/with-mdx:
     dependencies:
@@ -503,6 +655,13 @@ importers:
       preact:
         specifier: ^11.2.0
         version: 11.2.0(preact-render-to-string@6.8.3)
+    devDependencies:
+      '@astrojs/check':
+        specifier: ^0.9.12
+        version: link:../../packages/language-tools/astro-check
+      typescript:
+        specifier: ^6.0.3
+        version: 6.0.3
 
   examples/with-nanostores:
     dependencies:
@@ -521,6 +680,13 @@ importers:
       preact:
         specifier: ^11.2.0
         version: 11.2.0(preact-render-to-string@6.8.3)
+    devDependencies:
+      '@astrojs/check':
+        specifier: ^0.9.12
+        version: link:../../packages/language-tools/astro-check
+      typescript:
+        specifier: ^6.0.3
+        version: 6.0.3
 
   examples/with-tailwindcss:
     dependencies:
@@ -545,6 +711,13 @@ importers:
       vite:
         specifier: ^8.4.1
         version: 8.4.1(@types/node@22.20.7)(esbuild@0.28.2)(jiti@2.7.0)(sass@1.108.2)(tsx@4.23.15)(yaml@2.9.1)
+    devDependencies:
+      '@astrojs/check':
+        specifier: ^0.9.12
+        version: link:../../packages/language-tools/astro-check
+      typescript:
+        specifier: ^6.0.3
+        version: 6.0.3
 
   examples/with-vitest:
     dependencies:
@@ -554,6 +727,13 @@ importers:
       vitest:
         specifier: ^5.1.2
         version: 5.1.2(@opentelemetry/api@1.9.1)(@types/node@22.20.7)(vite@8.4.1)
+    devDependencies:
+      '@astrojs/check':
+        specifier: ^0.9.12
+        version: link:../../packages/language-tools/astro-check
+      typescript:
+        specifier: ^6.0.3
+        version: 6.0.3
 
   packages/astro:
     dependencies:

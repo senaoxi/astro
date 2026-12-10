@@ -16,5 +16,9 @@
     "@astrojs/node": "^11.1.15",
     "astro": "^7.4.14",
     "hono": "^4.13.23"
+  },
+  "devDependencies": {
+    "@astrojs/check": "^0.9.12",
+    "typescript": "^6.0.3"
   }
 }

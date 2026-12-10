@@ -18,7 +18,9 @@
   ],
   "scripts": {},
   "devDependencies": {
-    "astro": "^7.4.14"
+    "@astrojs/check": "^0.9.12",
+    "astro": "^7.4.14",
+    "typescript": "^6.0.3"
   },
   "peerDependencies": {
     "astro": "^5.0.0 || ^6.0.0 || ^7.0.0"
