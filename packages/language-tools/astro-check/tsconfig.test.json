@@ -1,4 +1,15 @@
 {
   "extends": "../../../configs/tsconfig.test.json",
-  "references": [{ "path": "./tsconfig.build.json" }, { "path": "./test/fixture/tsconfig.json" }]
+  "exclude": [
+    "./test/fixtures/**",
+    "./test/fixture/**"
+  ],
+  "liminaOptions": {
+    "implicitRefs": [
+      {
+        "path": "./tsconfig.build.json",
+        "reason": "test/watch.test.ts imports relative ../dist/watch.js built by tsconfig.build.json."
+      }
+    ]
+  }
 }

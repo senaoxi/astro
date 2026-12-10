@@ -1,5 +1,14 @@
 {
-  "extends": "../../../configs/tsconfig.base.json",
-  "include": ["./components/"],
-  "references": [{ "path": "./tsconfig.build.json" }, { "path": "./tsconfig.test.json" }]
+  "files": [],
+  "references": [
+    {
+      "path": "./tsconfig.source.json"
+    },
+    {
+      "path": "./tsconfig.build.json"
+    },
+    {
+      "path": "./tsconfig.test.json"
+    }
+  ]
 }

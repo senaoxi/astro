@@ -18,10 +18,12 @@
   },
   "imports": {
     "#import-plugin": {
+      "types": "./src/import-plugin-default.ts",
       "browser": "./dist/import-plugin-browser.js",
       "default": "./dist/import-plugin-default.js"
     },
     "#mdx-processor": {
+      "types": "./src/mdx/create-processor.ts",
       "browser": "./dist/mdx/create-processor-browser.js",
       "default": "./dist/mdx/create-processor.js"
     }

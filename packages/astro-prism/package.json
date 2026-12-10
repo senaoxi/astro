@@ -25,6 +25,7 @@
   },
   "imports": {
     "#prism-loadLanguages": {
+      "types": "./src/loadLanguages-default.ts",
       "workerd": "./dist/loadLanguages-workerd.js",
       "default": "./dist/loadLanguages-default.js"
     }

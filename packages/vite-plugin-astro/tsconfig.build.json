@@ -1,10 +1,9 @@
 {
   "extends": "../../configs/tsconfig.build.json",
   "compilerOptions": {
-    "types": ["node", "vite/client"]
-  },
-  "references": [
-    { "path": "../internal-helpers/tsconfig.json" },
-    { "path": "../runtime/tsconfig.json" }
-  ]
+    "types": [
+      "node",
+      "vite/client"
+    ]
+  }
 }

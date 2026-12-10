@@ -1,5 +1,11 @@
 {
-  "extends": "../../../configs/tsconfig.base.json",
-  "files": ["./bin/nodeServer.js", "./package.json"],
-  "references": [{ "path": "./tsconfig.build.json" }]
+  "files": [],
+  "references": [
+    {
+      "path": "./tsconfig.source.json"
+    },
+    {
+      "path": "./tsconfig.build.json"
+    }
+  ]
 }

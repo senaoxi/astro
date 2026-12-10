@@ -1,0 +1,7 @@
+{
+  "extends": "../../../configs/tsconfig.base.json",
+  "files": [
+    "./bin/nodeServer.js",
+    "./package.json"
+  ]
+}

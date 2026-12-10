@@ -1,0 +1,7 @@
+{
+  "extends": "../../../../../configs/tsconfig.base.json",
+  "files": [
+    "./renderers/woof/index.mjs",
+    "./renderers/meow/index.mjs"
+  ]
+}

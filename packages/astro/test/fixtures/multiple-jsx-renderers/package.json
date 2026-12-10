@@ -2,6 +2,7 @@
   "name": "@test/multiple-jsx-renderers",
   "private": true,
   "dependencies": {
-    "astro": "workspace:*"
+    "astro": "workspace:*",
+    "devalue": "^6.0.4"
   }
 }

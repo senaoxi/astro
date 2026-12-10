@@ -1,4 +1,3 @@
 {
-  "extends": "../../../configs/tsconfig.build.json",
-  "references": [{ "path": "../../../packages/astro/tsconfig.json" }]
+  "extends": "../../../configs/tsconfig.build.json"
 }

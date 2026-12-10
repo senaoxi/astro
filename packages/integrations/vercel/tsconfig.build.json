@@ -1,8 +1,8 @@
 {
   "extends": "../../../configs/tsconfig.build.json",
-  "include": ["./src", "./virtual.d.ts"],
-  "references": [
-    { "path": "../../astro/tsconfig.json" },
-    { "path": "../../internal-helpers/tsconfig.json" }
+  "include": [
+    "./src",
+    "./types.d.ts",
+    "./virtual.d.ts"
   ]
 }

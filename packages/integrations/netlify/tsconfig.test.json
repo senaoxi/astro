@@ -1,5 +1,8 @@
 {
   "extends": "../../../configs/tsconfig.test.json",
-  "exclude": ["./test/**/fixtures/**"],
-  "references": [{ "path": "./tsconfig.build.json" }]
+  "exclude": [
+    "./testfixtures/**",
+    "./test/**/fixtures/**",
+    "./test/hosted/hosted-astro-project/**"
+  ]
 }

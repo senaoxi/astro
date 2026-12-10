@@ -1,5 +1,14 @@
 {
   "extends": "../../../configs/tsconfig.test.json",
-  "include": ["test/**/*.ts"],
-  "references": [{ "path": "./tsconfig.build.json" }]
+  "include": [
+    "test/**/*.ts"
+  ],
+  "liminaOptions": {
+    "implicitRefs": [
+      {
+        "path": "./tsconfig.build.json",
+        "reason": "test/*.test.ts imports relative ../dist/transform.js built by tsconfig.build.json."
+      }
+    ]
+  }
 }

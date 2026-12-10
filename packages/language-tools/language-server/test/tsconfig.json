@@ -1,6 +1,20 @@
 {
   "extends": "../../../../configs/tsconfig.test.json",
-  "include": ["."],
-  "exclude": ["node_modules/", "fixture/", "check/fixture/", "check/fixture-references/"],
-  "references": [{ "path": "../../../astro/tsconfig.test.json" }]
+  "include": [
+    "."
+  ],
+  "exclude": [
+    "node_modules/",
+    "fixture/",
+    "check/fixture/",
+    "check/fixture-references/"
+  ],
+  "liminaOptions": {
+    "implicitRefs": [
+      {
+        "path": "../tsconfig.build.json",
+        "reason": "test/units/utils.test.ts imports relative ../../dist/* built by ../tsconfig.build.json."
+      }
+    ]
+  }
 }

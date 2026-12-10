@@ -1,7 +1,3 @@
 {
-  "extends": "../../../configs/tsconfig.language-tools.json",
-  "references": [
-    { "path": "../language-server/tsconfig.json" },
-    { "path": "../ts-plugin/tsconfig.json" }
-  ]
+  "extends": "../../../configs/tsconfig.language-tools.json"
 }

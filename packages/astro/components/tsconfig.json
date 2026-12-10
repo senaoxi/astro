@@ -1,3 +1,4 @@
 {
-  "extends": "../tsconfig.components.json"
+  "extends": "../tsconfig.components.json",
+  "include": ["./*.astro"]
 }

@@ -30,6 +30,7 @@
   },
   "imports": {
     "#shiki-engine": {
+      "types": "./src/shiki-engine-default.ts",
       "workerd": "./dist/shiki-engine-workerd.js",
       "default": "./dist/shiki-engine-default.js"
     }
