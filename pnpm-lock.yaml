@@ -55,8 +55,8 @@ importers:
         specifier: 5.82.1
         version: 5.82.1(@types/node@22.20.7)(typescript@6.0.3)
       limina:
-        specifier: link:../limina/packages/limina/dist
-        version: link:../limina/packages/limina/dist
+        specifier: https://pkg.pr.new/senaoxi/limina@7e85df3
+        version: https://pkg.pr.new/senaoxi/limina@7e85df3(@astrojs/check@packages+language-tools+astro-check)(knip@5.82.1)(publint@0.3.25)(svelte2tsx@0.7.64)(tsx@4.23.15)(typescript@6.0.3)
       pkg-pr-new:
         specifier: ^0.0.95
         version: 0.0.95
@@ -14803,6 +14803,45 @@ packages:
     resolution: {integrity: sha512-WkUDrojuJs0xkgGf2udWxa3yGBRxPtxUkB79i6aCZLRgc7PM8fZe9TosfPDcvEpQZbuFASnHYmRLBLUbmLOIIA==}
     engines: {node: '>= 12.0.0'}
 
+  limina@https://pkg.pr.new/senaoxi/limina@7e85df3:
+    resolution: {integrity: sha512-pMF0j389Lo2ajawlndvdNaPDbZPOu5VPlSGcPTlyACbMCk3gwoGpfkzGOWa9Gpqo+uQ+3LNxzOOTtAxkRnyGOQ==, tarball: https://pkg.pr.new/senaoxi/limina@7e85df3}
+    version: 0.5.0
+    engines: {node: ^22.22.3 || ^24.15.0 || >=26.0}
+    hasBin: true
+    peerDependencies:
+      '@arethetypeswrong/core': ^0.18.3
+      '@astrojs/check': '>=0.9.6 <0.10.0'
+      '@typescript/native-preview': '>=7.0.0-dev.20260421.2 <7.0.0'
+      knip: '>=6.0.0 <7.0.0'
+      npm-package-json-lint: '>=9.1.0 <10.0.0'
+      publint: '>=0.3.0 <0.4.0'
+      svelte-check: '>=4.0.0 <5.0.0'
+      svelte2tsx: ^0.7.61
+      tsx: ^4.9.0
+      typescript: '>=5.4.0 <5.10.0 || >=6.0.0 <6.1.0'
+      vue-tsc: ^2.2.0 || ^3.2.0
+    peerDependenciesMeta:
+      '@arethetypeswrong/core':
+        optional: true
+      '@astrojs/check':
+        optional: true
+      '@typescript/native-preview':
+        optional: true
+      knip:
+        optional: true
+      npm-package-json-lint:
+        optional: true
+      publint:
+        optional: true
+      svelte-check:
+        optional: true
+      svelte2tsx:
+        optional: true
+      tsx:
+        optional: true
+      vue-tsc:
+        optional: true
+
   linkedom@0.18.15:
     resolution: {integrity: sha512-o0w7eD/SvoCao+pUi6dzocCLuMR11g4Tv/et0W2OUzwWmUcewntSzyl+Ua/K+0yKym0Y/Mav3nFAaI5Av5jvZg==}
     engines: {node: '>=16'}
@@ -24840,6 +24879,19 @@ snapshots:
       lightningcss-linux-x64-musl: 1.33.0
       lightningcss-win32-arm64-msvc: 1.33.0
       lightningcss-win32-x64-msvc: 1.33.0
+
+  limina@https://pkg.pr.new/senaoxi/limina@7e85df3(@astrojs/check@packages+language-tools+astro-check)(knip@5.82.1)(publint@0.3.25)(svelte2tsx@0.7.64)(tsx@4.23.15)(typescript@6.0.3):
+    dependencies:
+      oxc-resolver: 11.24.2
+      picomatch: 4.0.7
+      tinyglobby: 0.2.17
+      typescript: 6.0.3
+    optionalDependencies:
+      '@astrojs/check': link:packages/language-tools/astro-check
+      knip: 5.82.1(@types/node@22.20.7)(typescript@6.0.3)
+      publint: 0.3.25
+      svelte2tsx: 0.7.64(svelte@5.60.2)(typescript@6.0.3)
+      tsx: 4.23.15
 
   linkedom@0.18.15:
     dependencies:
